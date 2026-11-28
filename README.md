@@ -8,19 +8,20 @@ Ask a question about base CATAN or classic Monopoly and get a short ruling that 
 
 ## Getting started
 
-1. Open the notebook in Colab and choose **Runtime → Run all** to try the starter. The sample uses invented rules and runs with Python’s standard library on a CPU.
+1. Open the notebook in Colab and choose **Runtime → Run all** to try the starter. The sample uses invented rules and runs with pandas and NumPy on a CPU without downloading a model.
 2. Use **File → Save a copy in Drive** for your own edits, or **File → Save a copy in GitHub** to save to a branch.
-3. Work through the notebook’s TODOs to replace the sample with rulebook data and connect the retrieval and generation models.
+3. Work through the notebook’s TODOs to replace the sample with rulebook data, generate MiniLM embeddings, and connect Llama.
 
 ## Data and evaluation
 
-- The initial corpus is 24 PDF pages across the two games. Record the rulebook edition, PDF page and printed page when they differ, section, category, and source URL when cleaning and chunking the text. [Base CATAN rulebook (16 pages)](https://www.catan.com/sites/default/files/2021-06/catan_base_rules_2020_200707.pdf) · [Classic Monopoly rulebook (8 pages)](https://www.hasbro.com/common/instruct/00009.pdf)
-- Embed chunks with `all-MiniLM-L6-v2` and use a FAISS index scoped to the selected game. Compare 3-, 5-, and 8-sentence chunks by how often the correct page or section appears in the top results.
-- Use Llama 3.2 3B Instruct to generate answers from retrieved passages. Include a citation for supported rulings, ask the player to switch games when their question names another game, and decline off-topic questions or questions the rulebook cannot answer. [Model card](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)
-- Plan for 120 verified questions (30 per team member) spanning common rules, edge cases, unanswerable questions, and adversarial prompts. Compare the same model with and without retrieval for answer correctness, citation correctness, and unsupported rulings.
-- Check publisher terms before sharing extracted rulebook text. Keep credentials in Colab Secrets and document any collection or retention of player questions.
+- The initial corpus is 24 PDF pages across the two games. Extract plain text, remove repeated headers and footers, and preserve the page and section headings. Label each chunk with the game, edition, PDF page, printed page when it differs, section, rule category, and source URL. [Base CATAN rulebook (16 pages)](https://www.catan.com/sites/default/files/2021-06/catan_base_rules_2020_200707.pdf) · [Classic Monopoly GB rulebook (8 pages)](https://902231.app.netsuite.com/core/media/media.nl?id=488686&c=902231&h=9fc37d8b226fe536bbfe&_xt=.pdf)
+- Embed chunks with `all-MiniLM-L6-v2` and store them in a searchable pandas DataFrame, following the Week 2 RAG lab. Filter rows by the selected game before ranking them. Compare 3-, 5-, and 8-sentence chunks by how often the correct page or section appears in the top results.
+- Use Llama 3.2 3B Instruct to generate a short ruling with the retrieved passage’s page and section. Ask for clarification if the game is unclear or ask the player to switch if they name a different game. Decline off-topic questions and questions without enough rulebook evidence. [Model card](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)
+- Write and verify 120 questions (30 per team member) spanning common rules, edge cases, unanswerable questions, and adversarial prompts. Compare the same model with and without retrieval. Grade each answer as correct, partially correct, or incorrect, check whether cited pages or sections match the answer key, and flag any ruling the rulebook fails to support.
+- Check how wording and language affect answers. Check publisher terms before sharing extracted rulebook text. Keep credentials in Colab Secrets and document how player questions are received, cleaned, and stored in each deployment.
 
 ## Course references
 
-- [Week 2 text generation](https://github.com/IAT-ExploringAI-2026/NLP-Week2-Text-Generation) for the RAG and Llama notebooks.
+- [Week 2 RAG notebook](https://github.com/IAT-ExploringAI-2026/NLP-Week2-Text-Generation/blob/main/Retrieval_Augmented_Generation_%28RAG%29.ipynb) for the pandas retrieval method.
+- [Week 2 text generation](https://github.com/IAT-ExploringAI-2026/NLP-Week2-Text-Generation) for the Llama lab.
 - [Week 1 text classification](https://github.com/IAT-ExploringAI-2026/NLP-Week1-Text-Classification) for embeddings and evaluation.
