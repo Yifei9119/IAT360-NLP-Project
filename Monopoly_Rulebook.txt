@@ -1,4 +1,4 @@
-﻿=== CORPUS: MONOPOLY (classic, UK edition) | Waddingtons, © 1996 Tonka Corporation | product code 14535GB0796 | currency £ ===
+﻿=== CORPUS: MONOPOLY (classic, North American edition) | Pawtucket, © 2007 Hasbro | currency $ ===
 
 
 === PDF page 1 | printed page 1 ===
@@ -37,14 +37,14 @@ To be the only player left in the game who is not bankrupt.
 ## SET UP [continued from p.1]
 4. The Banker and the Bank
 One player is elected Banker. If there are more than five players, the Banker may choose to take on this role only.
-The Banker gives each player £1,500 divided as follows:
-Two x £500
-Four x £100
-One x £50
-One x £20
-Two x £10
-One x £5
-Five x £1
+The Banker gives each player $1,500 divided as follows:
+Two x $500
+Four x $100
+One x $50
+One x $20
+Two x $10
+One x $5
+Five x $1
 In addition to holding the money, the Banker also keeps the Title Deed cards, Houses and Hotels until they are bought by the players. The Banker also pays salaries and bonuses, lends money when required on mortgages and collects all taxes, fines, loans and interest. In the event of auctions, the Banker acts as auctioneer.
 The Bank never "goes bankrupt" but can issue as much money as is necessary in the form of IOUs written on ordinary paper.
 5. Players roll both dice. The player with the highest score goes first and play passes to the left.
@@ -58,7 +58,7 @@ pay taxes
 draw a Chance or Community Chest card
 go to Jail
 rest on the Free Parking space
-collect £200 salary
+collect $200 salary
 be “Just Visiting” Jail
 
 
@@ -67,7 +67,7 @@ If you roll a double, move your token and act on the space you have landed on as
 
 
 ### Passing "GO"
-Every time you either land on or pass "GO" while moving in the direction of the arrow, you are paid £200 by the Bank. It is possible to collect £200 twice within one turn if, for example, you land on the Chance or Community Chest space immediately after "GO" and pick the card that tells you to "Advance to GO".
+Every time you either land on or pass "GO" while moving in the direction of the arrow, you are paid $200 by the Bank. It is possible to collect $200 twice within one turn if, for example, you land on the Chance or Community Chest space immediately after "GO" and pick the card that tells you to "Advance to GO".
 
 
 === PDF page 3 | printed page 3 ===
