@@ -8,9 +8,9 @@ Ask a question about base CATAN or classic Monopoly and get a short ruling that 
 
 ## Getting started
 
-1. Open the notebook in Colab and choose **Runtime → Run all** to try the starter. The sample uses invented rules and runs with pandas and NumPy on a CPU without downloading a model.
-2. Use **File → Save a copy in Drive** for your own edits, or **File → Save a copy in GitHub** to save to a branch.
-3. Work through the notebook’s TODOs to replace the sample with rulebook data, generate MiniLM embeddings, and connect Llama.
+1. Put `Catan_Base_Rulebook.txt` and `Monopoly_Rulebook.txt` in **My Drive → IAT 360 Project Files → NLP project**. If the shared project folder only appears under **Shared with me**, add a shortcut to **My Drive**.
+2. Open the notebook in Colab and run the Drive setup cell. Authorize the mount and edit the folder path in that cell if your shortcut is elsewhere.
+3. Run the data and retrieval cells. For Llama answers, use a GPU runtime and add an `HF_TOKEN` with model access to Colab Secrets. Set `LOAD_GENERATION_MODEL = False` for a retrieval-only preview.
 
 ## Data and evaluation
 
